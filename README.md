@@ -1,7 +1,6 @@
-# 🚀 Project Portfolio – Sreeja Gandla
-
-Welcome to my project repository!  
-I am a Computer Science student with a strong interest in software development and building real-world applications.
+👋 Hi, I'm Sreeja
+A passionate developer focused on Python, Web Development, and AI/ML.
+I enjoy building real-world projects and improving my problem-solving skills.
 
 ---
 
