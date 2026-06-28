@@ -1,16 +1,17 @@
-## Hi there 👋
+# 🚀 Project Portfolio – Sreeja Gandla
 
-<!--
-**sreejagandla/sreejagandla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my project repository!  
+I am a Computer Science student with a strong interest in software development and building real-world applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔹 Tech Stack
+- Programming: Java, Python, C  
+- Web: HTML, CSS, JavaScript  
+- Database: MySQL, SQLite  
+
+---
+## 🎯 About Me
+- Strong interest in Data Structures and Software Development  
+- Passionate about learning new technologies  
+- Looking for entry-level opportunities  
