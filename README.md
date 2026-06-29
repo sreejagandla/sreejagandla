@@ -1,10 +1,10 @@
-👋 Hi, I'm Sreeja
+👋  Hi I'm Sreeja
 A passionate developer focused on Java, DSA, Web Development, and AI/ML.
 I enjoy building real-world projects and improving my problem-solving skills.
 
 ---
 
-## 🔹 Tech Stack
+## 🔹 Tech Stack  
 - Programming: Java, DSA, Python, C  
 - Web: HTML, CSS, JavaScript  
 - Database: MySQL, SQLite  
